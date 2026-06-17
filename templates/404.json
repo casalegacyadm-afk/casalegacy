@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-message",
+      "settings": {
+        "eyebrow": "404",
+        "heading": "This page has slipped its stitching.",
+        "text": "The page you are looking for cannot be found. Allow us to show you back."
+      }
+    }
+  },
+  "order": ["main"]
+}

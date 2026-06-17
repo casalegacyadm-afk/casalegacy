@@ -1,0 +1,14 @@
+<section class="cl-section{% if section.settings.ink %} cl-section--ink{% endif %}">
+  <div class="cl-container cl-reveal">
+    <div class="cl-rte">{{ page.content }}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Page content",
+  "settings": [
+    { "type": "checkbox", "id": "ink", "label": "Use ink background", "default": false }
+  ]
+}
+{% endschema %}

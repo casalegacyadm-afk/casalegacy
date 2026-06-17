@@ -1,0 +1,40 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "The Bespoke Process",
+        "intro": "Seventy points of measure, taken by hand. This is how a Casa Legacy garment comes to fit one body and one body only."
+      }
+    },
+    "process": {
+      "type": "measure-grid",
+      "blocks": {
+        "p1": { "type": "point", "settings": { "number": "01", "label": "Shoulders" } },
+        "p2": { "type": "point", "settings": { "number": "02", "label": "Balance" } },
+        "p3": { "type": "point", "settings": { "number": "03", "label": "Chest Depth" } },
+        "p4": { "type": "point", "settings": { "number": "04", "label": "Back Structure" } },
+        "p5": { "type": "point", "settings": { "number": "05", "label": "Movement Allowance" } },
+        "p6": { "type": "point", "settings": { "number": "06", "label": "Posture Correction" } }
+      },
+      "block_order": ["p1", "p2", "p3", "p4", "p5", "p6"],
+      "settings": {
+        "eyebrow": "The Reading",
+        "heading": "Seventy points. One body.",
+        "lead": "Where a measuring tape stops, our reading continues — into balance, posture and the way you actually move.",
+        "btn_label": ""
+      }
+    },
+    "steps": {
+      "type": "rich-text",
+      "settings": {
+        "ink": true,
+        "eyebrow": "From First Conversation to Final Fitting",
+        "heading": "How a commission unfolds.",
+        "body": "<h3>01 — Consultation</h3><p>A private conversation about occasion, lifestyle and intent. No rush, no obligation.</p><h3>02 — The Seventy-Point Reading</h3><p>A complete measurement and a study of posture, balance and movement.</p><h3>03 — Cloth & Design</h3><p>Selection of mill, weight and weave, and the details that make the garment yours.</p><h3>04 — Fittings</h3><p>Successive fittings refine the cut until the garment disappears on the body.</p><h3>05 — Delivery</h3><p>The finished commission, pressed and ready for the life it was made for.</p>"
+      }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "process", "steps", "cta"]
+}

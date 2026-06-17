@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-message",
+      "settings": { "eyebrow": "Casa Legacy", "heading": "There is no cart here.", "text": "Casa Legacy is a bespoke house. Garments are commissioned in person, not purchased online." }
+    }
+  },
+  "order": ["main"]
+}

@@ -1,0 +1,24 @@
+<section class="cl-section{% if section.settings.ink %} cl-section--ink{% endif %}">
+  <div class="cl-container cl-reveal">
+    <div class="cl-split">
+      <div>
+        {% if section.settings.eyebrow != blank %}<div class="cl-eyebrow">{{ section.settings.eyebrow }}</div>{% endif %}
+        <h2 class="cl-h2">{{ section.settings.heading }}</h2>
+      </div>
+      <div class="cl-rte">{{ section.settings.body }}</div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Editorial split",
+  "settings": [
+    { "type": "checkbox", "id": "ink", "label": "Use ink background", "default": false },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The House" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "A singular atelier, devoted to one client at a time." },
+    { "type": "richtext", "id": "body", "label": "Body", "default": "<p>Casa Legacy is a private house of bespoke tailoring in The Binary by OMNIYAT, Business Bay. We do not chase trends or volume. We build garments the slow way — by hand, by measure, and by conversation — for a small circle of clients who understand that true luxury is quiet.</p>" }
+  ],
+  "presets": [{ "name": "Editorial split" }]
+}
+{% endschema %}

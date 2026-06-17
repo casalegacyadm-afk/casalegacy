@@ -1,0 +1,17 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Fabric Collection",
+        "intro": "We work only with the world's most respected mills. Choose your cloth by house, weight and weave — guided by a master's eye."
+      }
+    },
+    "mills": {
+      "type": "mill-grid",
+      "settings": { "eyebrow": "By Mill", "heading": "The houses that define cloth.", "btn_label": "" }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "mills", "cta"]
+}

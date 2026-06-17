@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-message",
+      "settings": { "eyebrow": "Casa Legacy", "heading": "By appointment only.", "text": "This is a private atelier — we do not sell online." }
+    }
+  },
+  "order": ["main"]
+}

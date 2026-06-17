@@ -1,0 +1,10 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": { "eyebrow": "The Journal", "intro": "Portraits, process and the point of view of a private atelier." }
+    },
+    "grid": { "type": "journal-grid" }
+  },
+  "order": ["hero", "grid"]
+}

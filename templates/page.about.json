@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "About Casa Legacy",
+        "intro": "A private house of bespoke tailoring in Business Bay, Dubai. Luxury is not displayed — it is lived."
+      }
+    },
+    "story": {
+      "type": "editorial-split",
+      "settings": {
+        "eyebrow": "Our Belief",
+        "heading": "Made for the life you actually lead.",
+        "body": "<p>Casa Legacy exists for a small circle of clients who understand that the finest things are felt, not shown. We build garments the slow way — by hand, by measure, and by conversation.</p><p>Our seventy-point measurement system reads not only the body but the way it moves, stands and lives. The result is tailoring that disappears on the wearer and returns, quietly, every time it is worn.</p>"
+      }
+    },
+    "mills": {
+      "type": "mill-grid",
+      "settings": { "eyebrow": "Our Partners", "heading": "Cloth from the world's great houses.", "lead": "", "btn_url": "/pages/fabric-collection" }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "story", "mills", "cta"]
+}

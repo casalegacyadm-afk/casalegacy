@@ -1,0 +1,17 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Frequently Asked Questions",
+        "intro": "Everything you might wish to know before your first visit to the atelier."
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "settings": { "eyebrow": "Questions", "heading": "Before your first visit." }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "faq", "cta"]
+}

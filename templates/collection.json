@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-message",
+      "settings": {
+        "eyebrow": "Casa Legacy",
+        "heading": "By appointment only.",
+        "text": "This is a private atelier. To view cloth and commission a garment, please request an appointment."
+      }
+    }
+  },
+  "order": ["main"]
+}

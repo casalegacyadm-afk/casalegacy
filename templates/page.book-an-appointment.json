@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Book an Appointment",
+        "intro": "Private consultations at our atelier in The Binary, Business Bay — by appointment only."
+      }
+    },
+    "form": { "type": "appointment-form" }
+  },
+  "order": ["hero", "form"]
+}

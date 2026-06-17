@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Client Stories",
+        "intro": "Discreet by nature, our clients speak rarely — and only in their own words."
+      }
+    },
+    "quote": {
+      "type": "quote",
+      "settings": { "ink": true, "btn_label": "" }
+    },
+    "grid": {
+      "type": "testimonials-grid",
+      "settings": { "eyebrow": "In Their Words", "heading": "A quiet circle of clients." }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "quote", "grid", "cta"]
+}

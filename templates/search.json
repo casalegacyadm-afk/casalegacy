@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-message",
+      "settings": { "eyebrow": "Casa Legacy", "heading": "Looking for something?", "text": "Reach the atelier directly via WhatsApp, or request a private appointment." }
+    }
+  },
+  "order": ["main"]
+}

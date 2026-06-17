@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="{{ settings.color_charcoal }}">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    <title>
+      {{ page_title }}{% if current_tags %} &ndash; {{ current_tags | join: ', ' }}{% endif %}{% unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless %}
+    </title>
+
+    {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+
+    {# --- Typography: editorial serif + clean sans --- #}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    {# --- Design tokens emitted from theme settings (single source of truth) --- #}
+    {%- style -%}
+      :root {
+        --charcoal: {{ settings.color_charcoal }};
+        --ink: {{ settings.color_ink }};
+        --alabaster: {{ settings.color_alabaster }};
+        --bronze: {{ settings.color_bronze }};
+        --stone: {{ settings.color_stone }};
+        --hairline: {{ settings.color_hairline }};
+        --pearl: {{ settings.color_pearl }};
+        --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+        --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+        --container: {{ settings.container_width }}px;
+        --section-space: {{ settings.section_spacing }}px;
+        --gutter: 24px;
+      }
+    {%- endstyle -%}
+
+    {{ 'base.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'theme.js' | asset_url }}" defer="defer"></script>
+
+    {{ content_for_header }}
+  </head>
+
+  <body class="template-{{ request.page_type | handle }}">
+    {% section 'header' %}
+
+    <main id="main-content" role="main">
+      {{ content_for_layout }}
+    </main>
+
+    {% section 'footer' %}
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "current": {
+    "color_charcoal": "#15120F",
+    "color_ink": "#0B0A08",
+    "color_alabaster": "#F3EEE5",
+    "color_bronze": "#B08D57",
+    "color_stone": "#B7B0A4",
+    "color_hairline": "#2A2620",
+    "color_pearl": "#FBF9F4",
+    "container_width": 1240,
+    "section_spacing": 120,
+    "whatsapp_number": "971582267000",
+    "instagram_handle": "casalegacybespoke",
+    "atelier_address": "The Binary by OMNIYAT, Business Bay, Dubai"
+  },
+  "presets": {
+    "Casa Legacy": {
+      "color_charcoal": "#15120F",
+      "color_ink": "#0B0A08",
+      "color_alabaster": "#F3EEE5",
+      "color_bronze": "#B08D57",
+      "color_stone": "#B7B0A4",
+      "color_hairline": "#2A2620",
+      "color_pearl": "#FBF9F4",
+      "container_width": 1240,
+      "section_spacing": 120
+    }
+  }
+}

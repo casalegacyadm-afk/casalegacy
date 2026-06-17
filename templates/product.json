@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "static-message",
+      "settings": {
+        "eyebrow": "Casa Legacy",
+        "heading": "Bespoke, never off the rack.",
+        "text": "We do not sell ready-made garments. Every commission begins with a private appointment."
+      }
+    }
+  },
+  "order": ["main"]
+}

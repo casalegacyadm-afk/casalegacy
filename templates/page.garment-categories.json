@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Garment Categories",
+        "intro": "Tailoring for every chapter — from the boardroom to the most important day of your life."
+      }
+    },
+    "categories": {
+      "type": "category-grid",
+      "blocks": {
+        "c1": { "type": "category", "settings": { "index": "01", "title": "Business", "tagline": "Authority, tailored for the working day." } },
+        "c2": { "type": "category", "settings": { "index": "02", "title": "Evening", "tagline": "Presence after dark." } },
+        "c3": { "type": "category", "settings": { "index": "03", "title": "Formal", "tagline": "Ceremony, observed correctly." } },
+        "c4": { "type": "category", "settings": { "index": "04", "title": "Casual", "tagline": "Ease without compromise." } },
+        "c5": { "type": "category", "settings": { "index": "05", "title": "Black Label", "tagline": "The house at its most exacting." } },
+        "c6": { "type": "category", "settings": { "index": "06", "title": "White Label", "tagline": "Bridal and celebration tailoring." } }
+      },
+      "block_order": ["c1", "c2", "c3", "c4", "c5", "c6"],
+      "settings": { "eyebrow": "The Wardrobe", "heading": "Garments for every chapter." }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "categories", "cta"]
+}

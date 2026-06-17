@@ -1,0 +1,26 @@
+<header class="cl-nav" data-nav>
+  <a href="{{ routes.root_url }}" class="cl-nav-logo">{{ section.settings.logo_text | default: shop.name }}</a>
+
+  <nav class="cl-nav-links" data-nav-links aria-label="Primary">
+    {%- if section.settings.menu != blank -%}
+      {%- for link in section.settings.menu.links -%}
+        <a href="{{ link.url }}" class="cl-nav-link">{{ link.title }}</a>
+      {%- endfor -%}
+    {%- endif -%}
+    <a href="{{ section.settings.cta_url }}" class="cl-nav-cta">{{ section.settings.cta_label }}</a>
+  </nav>
+
+  <button class="cl-nav-toggle" data-nav-toggle type="button" aria-label="Menu">&#9776;</button>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    { "type": "text", "id": "logo_text", "label": "Logo wordmark", "default": "Casa Legacy" },
+    { "type": "link_list", "id": "menu", "label": "Navigation menu", "info": "Create a menu in Navigation with your curated links." },
+    { "type": "text", "id": "cta_label", "label": "CTA button label", "default": "Book Appointment" },
+    { "type": "url", "id": "cta_url", "label": "CTA button link" }
+  ]
+}
+{% endschema %}

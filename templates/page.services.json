@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Services",
+        "intro": "From a single jacket to a complete wardrobe — every garment cut to the same uncompromising standard."
+      }
+    },
+    "services": {
+      "type": "category-grid",
+      "blocks": {
+        "s1": { "type": "category", "settings": { "index": "01", "title": "Bespoke Suits", "tagline": "Two- and three-piece, cut entirely to your measure." } },
+        "s2": { "type": "category", "settings": { "index": "02", "title": "Jackets & Blazers", "tagline": "Structured or soft, for business or weekend." } },
+        "s3": { "type": "category", "settings": { "index": "03", "title": "Shirts", "tagline": "Cut from the finest Thomas Mason and Albini cottons." } },
+        "s4": { "type": "category", "settings": { "index": "04", "title": "Trousers", "tagline": "Balanced, comfortable, impeccably finished." } },
+        "s5": { "type": "category", "settings": { "index": "05", "title": "Tuxedos & Formalwear", "tagline": "Evening and ceremonial dress, made to protocol." } },
+        "s6": { "type": "category", "settings": { "index": "06", "title": "Custom Styling", "tagline": "Wardrobe guidance for the occasions that matter." } }
+      },
+      "block_order": ["s1", "s2", "s3", "s4", "s5", "s6"],
+      "settings": { "eyebrow": "What We Make", "heading": "A complete house of tailoring." }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "services", "cta"]
+}

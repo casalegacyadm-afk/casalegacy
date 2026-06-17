@@ -1,0 +1,22 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Contact",
+        "intro": "We receive clients by appointment and by introduction. Reach us directly, or request a consultation below."
+      }
+    },
+    "details": {
+      "type": "rich-text",
+      "settings": {
+        "ink": true,
+        "eyebrow": "The Atelier",
+        "heading": "The Binary by OMNIYAT, Business Bay.",
+        "body": "<p><strong>Address</strong><br>The Binary by OMNIYAT, Business Bay, Dubai, United Arab Emirates</p><p><strong>WhatsApp</strong><br>+971 58 226 7000</p><p><strong>Instagram</strong><br>@casalegacybespoke</p><p><strong>Hours</strong><br>By appointment, daily 10:00 – 20:00 (GST)</p>"
+      }
+    },
+    "form": { "type": "appointment-form", "settings": { "eyebrow": "Enquire", "heading": "Send us a note." } }
+  },
+  "order": ["hero", "details", "form"]
+}

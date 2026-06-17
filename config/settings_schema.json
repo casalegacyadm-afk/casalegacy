@@ -1,0 +1,38 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Casa Legacy",
+    "theme_author": "Casa Legacy",
+    "theme_version": "1.0.0",
+    "theme_documentation_url": "https://casa-legacy.ae",
+    "theme_support_url": "https://casa-legacy.ae"
+  },
+  {
+    "name": "Brand colours",
+    "settings": [
+      { "type": "header", "content": "Dark, restrained palette" },
+      { "type": "color", "id": "color_charcoal", "label": "Charcoal (page background)", "default": "#15120F" },
+      { "type": "color", "id": "color_ink", "label": "Ink (deep sections)", "default": "#0B0A08" },
+      { "type": "color", "id": "color_alabaster", "label": "Alabaster (headings)", "default": "#F3EEE5" },
+      { "type": "color", "id": "color_bronze", "label": "Bronze (accent)", "default": "#B08D57" },
+      { "type": "color", "id": "color_stone", "label": "Stone (body text)", "default": "#B7B0A4" },
+      { "type": "color", "id": "color_hairline", "label": "Hairline (borders)", "default": "#2A2620" },
+      { "type": "color", "id": "color_pearl", "label": "Pearl (light accents)", "default": "#FBF9F4" }
+    ]
+  },
+  {
+    "name": "Layout",
+    "settings": [
+      { "type": "range", "id": "container_width", "label": "Container max width", "min": 1080, "max": 1440, "step": 20, "unit": "px", "default": 1240 },
+      { "type": "range", "id": "section_spacing", "label": "Section vertical spacing", "min": 72, "max": 180, "step": 4, "unit": "px", "default": 120 }
+    ]
+  },
+  {
+    "name": "Contact & social",
+    "settings": [
+      { "type": "text", "id": "whatsapp_number", "label": "WhatsApp number (digits only)", "default": "971582267000" },
+      { "type": "text", "id": "instagram_handle", "label": "Instagram handle", "default": "casalegacybespoke" },
+      { "type": "text", "id": "atelier_address", "label": "Atelier address", "default": "The Binary by OMNIYAT, Business Bay, Dubai" }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+<article>
+  <div class="cl-page-hero">
+    <div class="cl-page-hero__inner cl-reveal">
+      <div class="cl-eyebrow">The Journal{% if article.tags.size > 0 %} &middot; {{ article.tags.first }}{% endif %}</div>
+      <h1 class="cl-page-hero__title">{{ article.title }}</h1>
+      <p class="cl-lead" style="margin-top:24px;">{{ article.published_at | date: '%B %e, %Y' }}</p>
+    </div>
+  </div>
+  <section class="cl-section">
+    <div class="cl-container cl-reveal">
+      {%- if article.image -%}
+        <img src="{{ article.image | image_url: width: 1600 }}" alt="{{ article.title | escape }}" style="margin-bottom:48px;" width="1600" loading="lazy">
+      {%- endif -%}
+      <div class="cl-rte">{{ article.content }}</div>
+    </div>
+  </section>
+</article>
+
+{% schema %}
+{ "name": "Article", "settings": [] }
+{% endschema %}

@@ -1,0 +1,24 @@
+<section class="cl-section{% if section.settings.ink %} cl-section--ink{% endif %}">
+  <div class="cl-container cl-reveal">
+    <div class="cl-quote-wrap">
+      <div class="cl-quote-mark">&ldquo;</div>
+      <div class="cl-quote">{{ section.settings.quote }}</div>
+      {% if section.settings.attribution != blank %}<div class="cl-quote-attr">{{ section.settings.attribution }}</div>{% endif %}
+      {% if section.settings.btn_label != blank %}<a href="{{ section.settings.btn_url }}" class="cl-btn-ghost">{{ section.settings.btn_label }}</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured quote",
+  "settings": [
+    { "type": "checkbox", "id": "ink", "label": "Use ink background", "default": false },
+    { "type": "textarea", "id": "quote", "label": "Quote", "default": "I have been dressed by houses in London and Milan. Casa Legacy understood my posture in a single fitting — the jacket simply disappears when I wear it." },
+    { "type": "text", "id": "attribution", "label": "Attribution", "default": "A. R. · Business Bay, Dubai" },
+    { "type": "text", "id": "btn_label", "label": "Button label", "default": "Read Client Stories" },
+    { "type": "url", "id": "btn_url", "label": "Button link" }
+  ],
+  "presets": [{ "name": "Featured quote" }]
+}
+{% endschema %}

@@ -1,0 +1,22 @@
+{
+  "sections": {
+    "hero": {
+      "type": "page-hero",
+      "settings": {
+        "eyebrow": "Gallery & Lookbook",
+        "intro": "Selected commissions and details from the atelier."
+      }
+    },
+    "gallery": {
+      "type": "gallery",
+      "blocks": {
+        "g1": { "type": "image" }, "g2": { "type": "image" }, "g3": { "type": "image" },
+        "g4": { "type": "image" }, "g5": { "type": "image" }, "g6": { "type": "image" }
+      },
+      "block_order": ["g1", "g2", "g3", "g4", "g5", "g6"],
+      "settings": { "eyebrow": "Lookbook", "heading": "Selected work." }
+    },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["hero", "gallery", "cta"]
+}

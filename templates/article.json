@@ -1,0 +1,7 @@
+{
+  "sections": {
+    "article": { "type": "main-article" },
+    "cta": { "type": "cta-band", "settings": { "btn1_url": "/pages/book-an-appointment" } }
+  },
+  "order": ["article", "cta"]
+}

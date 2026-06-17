@@ -1,0 +1,63 @@
+<footer class="cl-footer">
+  <div class="cl-footer-grid">
+    <div>
+      <a href="{{ routes.root_url }}" class="cl-foot-logo">{{ section.settings.logo_text | default: shop.name }}</a>
+      <div class="cl-foot-tag">{{ section.settings.tagline }}</div>
+      <div class="cl-foot-addr">{{ settings.atelier_address }}</div>
+    </div>
+
+    {%- for block in section.blocks -%}
+      {%- if block.type == 'menu' -%}
+        <div {{ block.shopify_attributes }}>
+          <div class="cl-foot-h">{{ block.settings.heading }}</div>
+          {%- if block.settings.menu != blank -%}
+            {%- for link in block.settings.menu.links -%}
+              <a href="{{ link.url }}" class="cl-foot-link">{{ link.title }}</a>
+            {%- endfor -%}
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    {%- endfor -%}
+
+    <div>
+      <div class="cl-foot-h">Connect</div>
+      <a href="https://wa.me/{{ settings.whatsapp_number }}" class="cl-foot-link">WhatsApp +{{ settings.whatsapp_number }}</a>
+      <a href="https://instagram.com/{{ settings.instagram_handle }}" class="cl-foot-link">@{{ settings.instagram_handle }}</a>
+    </div>
+  </div>
+
+  <div class="cl-footer-bottom">
+    <div class="cl-foot-copy">&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}. All rights reserved.</div>
+    <div class="cl-foot-copy">{{ section.settings.note | default: 'By introduction or invitation.' }}</div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    { "type": "text", "id": "logo_text", "label": "Logo wordmark", "default": "Casa Legacy" },
+    { "type": "text", "id": "tagline", "label": "Tagline", "default": "Luxury is not displayed — it is lived." },
+    { "type": "text", "id": "note", "label": "Bottom note", "default": "By introduction or invitation." }
+  ],
+  "blocks": [
+    {
+      "type": "menu",
+      "name": "Menu column",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Explore" },
+        { "type": "link_list", "id": "menu", "label": "Menu" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Footer",
+      "blocks": [
+        { "type": "menu", "settings": { "heading": "Explore" } },
+        { "type": "menu", "settings": { "heading": "Appointments" } }
+      ]
+    }
+  ]
+}
+{% endschema %}
